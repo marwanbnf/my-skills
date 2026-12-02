@@ -48,6 +48,10 @@ git clone https://github.com/marwanbnf/my-skills && ./my-skills/install.sh
 
 `ui-ux-pro-max` is not here because it is already an Anthropic account skill.
 
+## Plugins
+
+`install.sh` also installs the [claude-mem](https://github.com/thedotmack/claude-mem) plugin (`claude-mem@thedotmack`) with the `claude` CLI, with its packages and its `claude-mem` launcher in `~/.local/bin`. That brings its 21 skills (`claude-mem:mem-search`, `claude-mem:make-plan`, ...). Its memory lives in `~/.claude-mem`, which a cloud container loses when it is reclaimed; `claude-mem:cloud-sync` can sync it to cmem.ai.
+
 ## Commands
 
 `commands/` holds slash commands; `install.sh` copies them to `~/.claude/commands/`.
@@ -60,4 +64,3 @@ git clone https://github.com/marwanbnf/my-skills && ./my-skills/install.sh
 - `impeccable`, `web-design-guidelines`, `vercel-react-best-practices`, `vercel-react-view-transitions`: already here (the last two as `react-best-practices` and `react-view-transitions`).
 - `ui-ux-pro-max`: an Anthropic account skill already.
 - `source-command-tidy-ui`: a Codex copy of `/tidy-ui`.
-- The 21 `claude-mem` skills: they need the plugin running. Install it inside Claude Code with `/plugin marketplace add thedotmack/claude-mem` and then `/plugin install claude-mem@thedotmack`.
